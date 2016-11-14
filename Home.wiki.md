@@ -1,1 +1,0 @@
-Troubleshooting guide for docker
