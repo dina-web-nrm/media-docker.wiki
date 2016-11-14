@@ -1,3 +1,9 @@
+# see all running containers on the entire system
+docker ps
+
+# see all images
+docker images -a
+
 # Login and check the GNU/Linux-distribution of your system
 
 > **docker exec -it \<container\> bash** <br>
