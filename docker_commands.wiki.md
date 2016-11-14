@@ -4,7 +4,9 @@ docker ps
 #See all images on your system
 docker images -a
 
-# Login and check the GNU/Linux-distribution of your system
+#Check the GNU/Linux-distribution in your container
+
+you start with logging in to the container.
 
 > **docker exec -it \<container\> bash** <br>
 > [root@30fe1cb9b355 wildfly]# **cat /etc/*-release** <br>
