@@ -13,3 +13,12 @@
 > CPE_NAME="cpe:/o:centos:centos:7" <br>
 > HOME_URL="https://www.centos.org/" <br>
 > BUG_REPORT_URL="https://bugs.centos.org/" <br>
+
+
+***
+
+# remove containers , remove images
+# Delete all containers <br>
+docker rm -f $(docker ps -a -q) <br>
+# Delete all images <br>
+docker rmi -f $(docker images -q) <br>
