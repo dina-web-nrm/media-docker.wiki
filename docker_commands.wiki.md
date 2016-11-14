@@ -1,4 +1,4 @@
-# see all running containers on the your system
+#See all running containers on your system
 docker ps
 
 # see all images
