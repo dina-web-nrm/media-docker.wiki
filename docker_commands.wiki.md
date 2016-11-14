@@ -15,10 +15,12 @@
 > BUG_REPORT_URL="https://bugs.centos.org/" <br>
 
 ***
+
 # fetch a single image and run that image
 1. docker pull dina/media:v0.4
 2. docker run --rm -it dina/media:v0.4 bash
 3. docker run -it -p 9990:9990 dina/media:v0.4
+
 ***
 
 # remove all containers , remove all images
