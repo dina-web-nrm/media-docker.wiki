@@ -14,11 +14,24 @@
 > HOME_URL="https://www.centos.org/" <br>
 > BUG_REPORT_URL="https://bugs.centos.org/" <br>
 
-
+***
+# fetch a single image and run that image
+1. docker pull dina/media:v0.4
+2. docker run --rm -it dina/media:v0.4 bash
+3. docker run -it -p 9990:9990 dina/media:v0.4
 ***
 
-# remove containers , remove images
+# remove all containers , remove all images
 **Delete all containers** <br>
 docker rm -f $(docker ps -a -q) <br>
 **Delete all images** <br>
 docker rmi -f $(docker images -q) <br>
+
+***
+
+# remove a single container, remove a single image
+remove one image:
+docker rmi dina/media:v0.4
+
+remove a single container ( whith id = beec50b40e9cf67cddd7cf38557f60510d22d2d90182932dfd56974da5075b27 ) 
+docker rm beec50b40e9cf67cddd7cf38557f60510d22d2d90182932dfd56974da5075b2
