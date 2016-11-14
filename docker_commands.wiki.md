@@ -1,7 +1,7 @@
 # Login and check the GNU/Linux-distribution of your system
 
-> **docker exec -it <container> bash** <br>
-> [root@30fe1cb9b355 wildfly]# cat /etc/*-release <br>
+> **docker exec -it \<container\> bash** <br>
+> [root@30fe1cb9b355 wildfly]# **cat /etc/*-release** <br>
 > CentOS Linux release 7.2.1511 (Core) <br>
 > NAME="CentOS Linux" <br>
 > VERSION="7 (Core)" <br>
