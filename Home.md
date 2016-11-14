@@ -1,1 +1,1 @@
-Welcome to the media-docker wiki!
+Troubleshooting guide for docker.
