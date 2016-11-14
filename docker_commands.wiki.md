@@ -18,7 +18,7 @@
 ***
 
 # remove containers , remove images
-# Delete all containers <br>
+**Delete all containers** <br>
 docker rm -f $(docker ps -a -q) <br>
-# Delete all images <br>
+**Delete all images** <br>
 docker rmi -f $(docker images -q) <br>
