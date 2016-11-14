@@ -1,7 +1,7 @@
 #See all running containers on your system
 docker ps
 
-# see all images
+#See all images on your system
 docker images -a
 
 # Login and check the GNU/Linux-distribution of your system
