@@ -4,7 +4,7 @@ docker ps
 #See all images on your system
 docker images -a
 
-#Check the GNU/Linux-distribution in your container
+#Check the GNU/Linux-dist. in your container
 
 you start with logging in to the container.
 
